@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information Technology-FAQ'S</title>
+  <link rel="stylesheet" href="faq.css">
+  <!-- link -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!--section 1 Navbar -->
+  <header>
+    <section class="section1">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="home.html" class="btn login"><img src="images\logo.png" alt="logo" ></a>      
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+        
+        <div class="nav-cont">
+          <ul id="nav-links">
+            <li><a href="#ip">Internship</a></li>
+            <li><a href="#ws">Work Shops</a></li>
+            <li><a href="#os">Official Tours</a></li>
+          </ul>
+          <div class="nav-btns">
+            <a href="sign-in.html" class="btn login">Sign in</a>
+            <a href="sign-up.html" class="btn register">Register</a>
+          </div>
+        </div>  
+      </nav>
+    </section>
+  </header>
+
+  <!--section 2 services -->
+  <section class="section2">
+    <img src="images\faq-image.jpeg" alt="Students" class="hero-img">
+    <!-- Services Section -->
+    <div class="services">
+      <h2>FAQ’S</h2>
+      <h3>Our Services</h3>
+      <div class="service-cards">
+        <div class="service-card" id="ip">
+          <i class="ri-briefcase-line"></i>
+          <h3 >INTERNSHIP</h3>
+          <p>
+            Find internship opportunities, guidelines, and application procedures. 
+            Access required forms, approval processes, and updates related to industry training.
+          </p>
+        </div>
+        <div class="service-card" id="ws">
+          <i class="ri-tools-line"></i>
+          <h3 >WORKSHOPS</h3>
+          <p>
+            Explore upcoming workshops, hands-on training sessions, and skill development programs. 
+            View schedules, guidelines, and registration details.
+          </p>
+        </div>
+        <div class="service-card" id="os">
+          <i class="ri-road-map-line"></i>
+          <h3 >OFFICIAL TOURS</h3>
+          <p>
+            View details of academic tours, industrial visits, and official travel notifications including 
+            schedules, guidelines, and approvals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- section 3 Footer -->
+  <footer>
+    <section class="section3">
+      <div class="footer-cols">
+        <div class="font-awesome">
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+        <div>
+          <h4>Use cases</h4>
+          <a href="#">Overview</a>
+          <a href="#">Use cases</a>
+          <a href="#">Explore</a>
+          <a href="#">About</a>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#">Labs</a>
+          <a href="#">Dept</a>
+          <a href="#">Class</a>
+          <a href="student.html">Student</a>
+          <a href="faq.html">FAQs</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#">Links</a>
+          <a href="#">Profiles</a>
+          <a href="#">FAQs</a>
+          <a href="#">Credits</a>
+          <a href="#">Placement</a>
+        </div>
+      </div>
+      <p class="copyright">© 2025 Department of Information Technology</p>
+    </section>
+  </footer>
+
+  <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const navbar = document.querySelector(".navbar");
+      const icon = menuToggle.querySelector("i");
+
+      menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+        icon.classList.toggle("fa-bars");
+        icon.classList.toggle("fa-times");
+      });
+  </script>
+
+</body>
+</html>

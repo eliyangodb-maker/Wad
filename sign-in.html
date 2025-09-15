@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGN IN</title>
+  <link rel="stylesheet" href="sign-in.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="signin">
+    <h1>SIGN IN</h1>
+    <form id="loginForm" action="/action_page.php" method="post">
+      
+      <!-- Email / Student ID -->
+      <label for="uemail">Student_ID or Email Address *</label>
+      <div class="input-box">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="uemail" name="uemail" class="txt" required>
+      </div>
+
+      <!-- Password -->
+      <label for="password">Password *</label>
+      <div class="input-box">
+        <i class="fa-solid fa-lock" id="togglePassword"></i>
+        <input type="password" id="password" name="password" minlength="8" class="txt" required>
+      </div>
+      
+      <!-- Remember Me -->
+      <div class="remember-me">
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember">Remember Me</label>
+      </div>
+      
+      <!-- Submit -->
+      <button type="submit" class="btn" id="loginBtn">
+        <span class="btn-text">LOGIN</span>
+      </button>
+      
+      <!-- Links -->
+      <a href="lost-password.html">Lost your password?</a><br>
+      <a href="home.html">&larr; Back to homepage</a>
+    </form>
+  </div>
+
+  
+</body>
+</html>

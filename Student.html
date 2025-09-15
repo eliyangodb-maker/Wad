@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information Technology-students</title>
+    <link rel="stylesheet" href="student.css">
+    <!-- LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+
+    <!-- Section 1 navbar-->
+    <header>
+      <section class="section1">
+        <nav class="navbar">
+            <a href="home.html" class="btn-login">
+              <img src="images\logo.png" alt="logo" >
+            </a>
+          
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+              <i class="fas fa-bars"></i>
+            </button>
+
+          <div class="nav-cont">  
+
+            <ul id="nav-links">
+              <li><a href="#tt">Time Table</a></li>
+              <li><a href="#nn">Notification</a></li>
+              <li><a href="#en">Examination</a></li>
+              <li><a href="#rt">Result</a></li>
+              <li><a href="#ns">Norms/Forms</a></li>
+              <li><a href="#sn">Student Registration</a></li>
+              <li><a href="#as">Activity Points</a></li>
+            </ul>
+
+            <div class="nav-btns">
+              <a href="sign-in.html" class="btn login">Sign in</a>
+              <a href="sign-up.html" class="btn register">Register</a>
+            </div>
+          </div>
+        </nav>
+      </section>
+    </header>
+      
+    <!-- Section 2 vission and mission-->
+    <section class="section2">
+      <img src="images\college-group.jpg" alt="Department Group" class="hero-img">
+      <div class="vision-mission">        
+        <h2>INFORMATION TECHNOLOGY</h2>
+        <h3>VISION</h3>
+        <p>
+          "To be a centre of excellence in the field of Information Technology which
+          nurtures young minds through technological adoption, research, innovation and
+          entrepreneurial skills supporting the socio economic needs of society and industry"
+        </p>
+        <h3>MISSION</h3>
+        <ul>
+          <li>01. Imparting career oriented professional education to students through effective delivery of the curriculum.</li>
+          <li>02. Establishing effective laboratories and cutting edge technologies through industry collaborations and applied research.</li>
+          <li>03. Empowering individuals to be socially responsible by inculcating critical thinking, innovation and ethical values.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 3 students -->
+    <section class="section3">
+      <h2>STUDENTS</h2>
+      <p>Details</p>
+
+      <div class="full-card-cont" id="tt">
+        <i class="ri-calendar-line"></i>
+        <div class="full-card">
+          <h3 >TIME TABLE</h3>
+          <p>View your semester-wise class schedules. Including lecture timings, lab sessions, and holidays. Stay updated with the latest timetable changes and plan your day efficiently.</p>
+        </div>
+      </div>
+
+      <div class="full-card-cont"  id="nn">
+        <i class="ri-notification-3-line"></i>
+        <div class="full-card">
+          <h3>NOTIFICATION</h3>
+          <p>Keep yourself aware with class schedules, lab info, lecturer timings, lab sessions, and holidays. Stay updated with the latest timetable changes and plan your day efficiently.</p>
+        </div>
+      </div>
+
+      <div class="full-card-cont" id="en">
+        <i class="ri-file-list-3-line"></i>
+        <div class="full-card">
+          <h3>EXAMINATION</h3>
+          <p>View upcoming semester exams, internal exams, results, and related guidelines. Stay updated with all examination notifications and results in one place.</p>
+      </div>
+      </div>
+
+      <div class="full-card-cont" id="rt">
+        <i class="ri-file-list-3-line"></i>  
+        <div class="full-card">    
+          <h3>RESULT</h3>
+          <p>Check your semester results, grade reports, and academic performance at ease. Get access to your academic track records instantly.</p>
+      </div>
+      </div>
+
+      <div class="full-card-cont" id="ns">
+        <i class="ri-article-line"></i>
+        <div class="full-card">
+          <h3>NORMS & FORMS</h3>
+          <p>Access all academic rules, regulations, and official forms for submissions, applications, and grievances. Stay updated with the latest rules and procedures.</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- section 4 Footer -->
+    <footer>
+      <section class="section4">
+        <div class="footer-cols">
+          <div class="font-awesome">
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+          <div>
+            <h4>Use cases</h4>
+            <a href="#">Overview</a>
+            <a href="#">Use cases</a>
+            <a href="#">Explore</a>
+            <a href="#">About</a>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="#">Labs</a>
+            <a href="#">Dept</a>
+            <a href="#">Class</a>
+            <a href="student.html">Student</a>
+            <a href="faq.html">FAQs</a>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <a href="#">Links</a>
+            <a href="#">Profiles</a>
+            <a href="#">FAQs</a>
+            <a href="#">Credits</a>
+            <a href="#">Placement</a>
+          </div>
+        </div>
+        <p class="copyright">© 2025 Department of Information Technology</p>
+      </section>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const navbar = document.querySelector(".navbar");
+      const icon = menuToggle.querySelector("i");
+
+      menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+        icon.classList.toggle("fa-bars");
+        icon.classList.toggle("fa-times");
+      });
+    </script>
+
+  </body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REGISTER</title>
+  <link rel="stylesheet" href="sign-up.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="signup">
+    <h1>SIGN UP</h1>
+    <form id="registerForm" action="/action_page.php" method="post">
+      
+      <!-- Student ID -->
+      <label for="sid">Student_ID*</label>
+      <div class="input-box">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="sid" name="sid" class="txt" required>
+      </div>
+
+       <!-- Email -->
+      <label for="uemail">Email Address *</label>
+      <div class="input-box">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="uemail" name="uemail" class="txt" required>
+      </div>
+
+      <!-- Password -->
+      <label for="password">Password *</label>
+      <div class="input-box">
+        <i class="fa-solid fa-lock" id="togglePassword"></i>
+        <input type="password" id="password" name="password" minlength="8" class="txt" required>
+      </div>
+      
+      <!-- Remember Me -->
+      <div class="remember-me">
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember">Remember Me</label>
+      </div>
+      
+      <!-- Submit -->
+      <button type="submit" class="btn" id="loginBtn">
+        <span class="btn-text">REGISTER</span>
+      </button>
+      
+      <!-- Links -->
+      <a href="sign-in.html">Already have an account?Log in</a><br>
+      <a href="home.html">&larr; Back to homepage</a>
+    </form>
+  </div>
+
+  
+</body>
+</html>

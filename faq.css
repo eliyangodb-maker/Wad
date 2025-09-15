@@ -1,0 +1,254 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------------- SECTION 1 ---------------- */
+/*navbar*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #1a2b3c; 
+  width: 100%; 
+}
+/*button*/
+.nav-btns .btn {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+/*button login*/
+.nav-btns .login {
+  background: #ffffff;
+  color: #454545;
+}
+.btn.login:hover {
+  background: #454545;
+  color:#ffffff;
+}
+/*button register*/
+.nav-btns .register {
+  background: #454545;
+  color: #ffffff;
+}
+.btn.register:hover {
+  background: #ffffff;
+  color: grey;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:focus {
+  outline: 2px dashed #0077cc;
+  outline-offset: 4px;
+}
+/*logo*/
+.navbar img{
+height: 40px;
+border-radius:50%;
+}
+
+/*MENU*/
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #fff;
+  cursor: pointer;
+}
+/* Navbar container */
+.navbar .nav-cont {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+#nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+#nav-links li a {
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+#nav-links li a:hover {
+  color: #ffcc00;
+}
+
+/* ---------------- SECTION 2 ---------------- */
+/*  image*/
+.section2 img {
+  background-color: #f8f9fa;
+  width: 100%;
+  max-height: 50vw;
+  object-fit: cover;
+}
+/*  Services */
+.services {
+  text-align: center;
+}
+/*  h2*/
+.services h2 {
+  padding-top: 2vh;
+  font-size: 5vw;
+  font-weight: bold;
+  color: #001f54;
+}
+/*  p*/
+.services h3 {
+   font-size: 3vw;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+ 
+/*  service-cards*/
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 3vw;
+  margin: 2vw 2vw;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+}
+/*  service-card*/
+.service-card {
+  background: #fff;
+  padding: 2vw;
+  width: 29vw;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+/*  service-card:hover*/
+.service-card:hover {
+  transform: translateY(-5px);
+}
+/*  service-card i*/
+.service-card i {
+  font-size: 7vw;
+  color: #001f54;
+  margin: 20px;
+  margin-bottom: 12px;
+}
+/*  service-card h3*/
+.service-card h3 {
+  margin-bottom: 10px;
+  font-size: 2vw;
+  color: #001f54;
+}
+/*  service-card p*/
+.service-card p {
+  font-size: 1.5vw;
+  text-align: left;
+}
+
+/* ---------------- SECTION 3 ---------------- */
+/*footer*/
+footer {
+  background: #ffffff;
+  color: #000;
+  }
+/*  cols*/
+.footer-cols {
+  display: flex;
+  justify-content:center;
+  gap: 10vw;
+  flex-wrap: wrap;
+  text-align:center;
+}
+/*  cols h4*/
+.footer-cols h4 {
+  margin-bottom: 10px;
+  font-size: 1.7vw;
+}
+/*  cols links*/
+.footer-cols a {
+  display: block;
+  margin-bottom: 6px;
+  color: #000;
+  text-decoration: none;
+  font-size: 1.5vw;
+  text-align: left;
+}
+/*  font-awesome*/
+.font-awesome{
+  display: flex;
+  padding-top: .2vw;
+}
+/*  font-awesome links*/
+.font-awesome a{
+  padding-left: 2vw;
+  font-size: 1.5vw;
+}
+/*  cols links hover*/
+.footer-cols a:hover {
+  color: grey;
+}
+/*  paragraph*/
+footer p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.5vw;
+}
+
+
+
+/* ---------------- MOBILE NAVBAR ---------------- */
+/* Mobile navbar */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .navbar{
+    height: 50px;
+    
+  }
+  .navbar img{
+    width:25px;
+    height: 25px;
+  }
+  .navbar .nav-cont {
+    display: none;
+    flex-direction: column;
+    background: #1a2b3c;
+    position: absolute;
+    z-index: 1;
+    top: 50px;
+    right: 0px;
+    width: 200px;
+    padding: 20px;
+    transition: right 0.5s ease-in-out;
+    border-left: 3px solid #ffd700;
+    border-bottom: 3px solid #ffd700;
+  }
+  .navbar.active .nav-cont {
+    display: flex;
+  }
+  #nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+ 
+}
